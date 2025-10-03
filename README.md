@@ -8,7 +8,6 @@ Users can browse a menu, add items to a cart, and view the total price (with tax
 - Order Beef Burger, Chicken Burger, Salad, Fries, and Drinks  
 - Shopping cart functionality  
 - Total price calculation with 14% tax  
-- "Contact Us" option  
 
 ## Technologies
 - Python (Console Application)
